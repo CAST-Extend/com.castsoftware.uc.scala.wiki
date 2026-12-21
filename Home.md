@@ -15,7 +15,7 @@ The Extension adds extra artifacts (28 object types) and extra quality rules (35
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.0
+- Version: 1.0.0 (not published)
 - Date: 15/09/2026
 - Key Notes: First release. UA-based Scala parser producing 28 object types and 35 quality rules (reliability, security, performance, maintainability).
 
