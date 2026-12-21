@@ -19,9 +19,13 @@ The table below indicates the current version of the Extension and history of ve
 - Date: 15/09/2026
 - Key Notes: First release. UA-based Scala parser producing 28 object types and 35 quality rules (reliability, security, performance, maintainability).
 
-- Version: 1.0.1
+- Version: 1.0.1 (not published)
 - Date: 01/10/2026
 - Key Notes: Installation debug, links to tables.
+
+- Version: 1.0.2
+- Date: 21/12/2026
+- Key Notes: Version for Extend.
 
 ## 1.2 Use Cases
 
