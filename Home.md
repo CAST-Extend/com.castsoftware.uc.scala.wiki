@@ -25,7 +25,11 @@ The table below indicates the current version of the Extension and history of ve
 
 - Version: 1.0.2
 - Date: 21/12/2026
-- Key Notes: Version for Extend.
+- Key Notes: Version for Extend (removed).
+
+- Version: 1.2.0
+- Date: 22/12/2026
+- Key Notes: Install bug.
 
 ## 1.2 Use Cases
 
